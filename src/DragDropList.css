@@ -1,0 +1,25 @@
+.container {
+    width: 300px;
+    margin: 40px auto;
+    text-align: center;
+    font-family: Arial;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    background: #fce3dc;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: grab;
+    transition: background 0.2s;
+  }
+  
+  li:hover {
+    background: #f8bfb1;
+  }
+  
